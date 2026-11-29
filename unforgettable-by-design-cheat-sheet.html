@@ -267,6 +267,48 @@ em{font-style:italic}
 @media (max-width:1100px){.read{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:640px){.read{grid-template-columns:1fr}}
 
+/* ---------- personal cheat sheet ---------- */
+.pcs-head{border-top:1px solid #ffffff40;padding-top:20px;margin-top:6px}
+.pcs-mix{font:400 clamp(30px,3.2vw,52px)/1.1 var(--serif)}
+.pcs-mix b{font-weight:400}
+.pcs-mix .x{color:#fff1fa;text-shadow:0 0 2px #fff,0 0 12px #ff4aab,0 0 36px #ff1688;font-size:.75em}
+.pcs-kw{font:400 12.5px/1.6 var(--mono);text-transform:uppercase;letter-spacing:.12em;color:var(--pink);margin-top:10px}
+.pcs-attract{margin-top:26px}
+.pcs-attract ul{display:grid;gap:8px}
+.pcs-attract li{font:400 clamp(19px,1.6vw,24px)/1.3 var(--serif)}
+.pcs-attract li span{display:inline-block;min-width:7.5em;font:400 12px var(--mono);text-transform:uppercase;letter-spacing:.1em;color:var(--pink);vertical-align:3px}
+.pcs-cols{display:grid;gap:clamp(20px,2.6vw,44px);margin-top:30px}
+.pcs-cols.c2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.pcs-cols.c3{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:1000px){.pcs-cols.c2,.pcs-cols.c3{grid-template-columns:1fr}}
+.pcs-col{border-top:1px solid #ffffff40;padding-top:16px;min-width:0}
+.pcs-top{display:flex;gap:14px;align-items:center;margin-bottom:12px}
+.pcs-top img{width:64px;height:auto;flex:0 0 64px}
+.pcs-name{font:400 32px/1 var(--serif)}
+.pcs-group{font:400 11px var(--mono);text-transform:uppercase;letter-spacing:.12em;opacity:.7;margin-top:6px}
+.pcs-col dl>div{padding:10px 0;border-top:1px dashed var(--line-d)}
+.pcs-col dt{font:400 11px var(--mono);text-transform:uppercase;letter-spacing:.12em;color:var(--pink);margin-bottom:4px}
+.pcs-col dd{font-size:15.5px;color:var(--mute-d)}
+.pcs-col .words{margin-top:6px}
+.pcs-col .words li{color:var(--paper);font-size:17px}
+.pcs-col .named li{color:var(--paper);font-size:14px}
+.pcs-col .dot{width:18px;height:18px;flex-basis:18px}
+.pcs-img{margin-top:8px}
+.pcs-line{font:400 21px/1.25 var(--serif)!important;color:var(--paper)!important}
+.pcs-more{display:inline-block;margin-top:12px;font:400 12px var(--mono);text-transform:uppercase;letter-spacing:.1em;color:var(--pink);text-decoration:none}
+.pcs-hint{margin-top:18px;color:var(--mute-d)}
+.pcs-try{margin-top:24px;font:400 clamp(19px,1.6vw,24px)/1.35 var(--serif);max-width:70ch}
+.toast{position:fixed;left:50%;bottom:calc(22px + env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);background:var(--paper);color:var(--ink);padding:12px 18px;font:500 15px var(--sans);box-shadow:0 10px 40px #0008;opacity:0;pointer-events:none;transition:.25s;z-index:80;max-width:calc(100vw - 32px)}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- help invitation ---------- */
+.help-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,90px);align-items:end}
+.help-links{display:flex;flex-wrap:wrap;gap:14px;margin-top:4px}
+.big-link.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.big-link.ghost:hover{background:var(--ink);color:var(--paper)}
+.help .sig{margin-top:16px;font-family:var(--mono);letter-spacing:.04em}
+@media (max-width:900px){.help-grid{grid-template-columns:1fr}}
+
 /* ---------- footer ---------- */
 .foot{padding-block:44px calc(44px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line-d);color:var(--mute-d)}
 .foot .wrap{display:flex;flex-direction:column;gap:6px}
@@ -475,11 +517,11 @@ textarea:focus{outline:2px solid var(--pink);outline-offset:1px}
         <p class="eyebrow">Go deeper</p>
         <h3>Want the full meaning of <em>your gates?</em></h3>
         <p>In the Human Design ReDefined Lab you can use the Infinite Chart Decoder and other tools to understand all of this in much more detail.</p>
-        <a class="go light-go" href="https://www.skool.com/human-design-redefined-lab-5494/about" target="_blank" rel="noopener">Join the Human Design ReDefined Lab ↗</a>
+        <a class="go light-go" href="https://thefire.games/human-design-redefined-lab" target="_blank" rel="noopener">Join the Human Design ReDefined Lab ↗</a>
       </div>
       <div class="dm">
         <p class="eyebrow">Need support?</p>
-        <p class="dm-t">Send me a DM on <a href="https://www.skool.com/human-design-redefined-lab-5494/about" target="_blank" rel="noopener">Skool</a> or <a href="https://www.instagram.com/terezaskranka/" target="_blank" rel="noopener">Instagram</a>. I’m happy to help you read your clues.</p>
+        <p class="dm-t">Send me a DM on <a href="https://thefire.games/human-design-redefined-lab" target="_blank" rel="noopener">Skool</a> or <a href="https://www.instagram.com/terezaskranka/" target="_blank" rel="noopener">Instagram</a>. I’m happy to help you read your clues.</p>
         <p class="small">Tereza Škraňka Procházková</p>
       </div>
     </div>
